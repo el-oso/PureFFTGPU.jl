@@ -72,11 +72,8 @@ end
 
 clock = clock_guard()
 
-const KAExt = Base.get_extension(PureFFT, :PureFFTKAExt)
-isnothing(KAExt) && error(
-    "PureFFTKAExt did not load — CUDA.jl should transitively load its KernelAbstractions/" *
-    "GPUArraysCore trigger deps; check `using CUDA` ran before this point.",
-)
+import PureFFTGPU
+const KAExt = PureFFTGPU                          # the split package (was the in-repo extension)
 
 purefft_plan(x) = PureFFT.plan_pfft(x, 1; inplace = true)   # the public forcing entry (cuFFT claims plan_fft on CuArray)
 cufft_plan(x) = CUDA.CUFFT.plan_fft!(x, 1)
