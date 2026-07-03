@@ -1,0 +1,25 @@
+name = "PureFFTGPU"
+uuid = "08b7c49c-8ed7-497e-aad0-6864b3c98d4f"
+version = "0.1.0"
+authors = ["el_oso"]
+
+[deps]
+AbstractFFTs = "621f4979-c628-5d54-868e-fcf4e3e8185c"
+GPUArraysCore = "46192b85-c4d5-4398-a991-12ede77f4527"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+PureFFT = "4bd8a7c1-2372-4ecc-824d-9832c6b13f99"
+
+[weakdeps]
+CUDA = "052768ef-5323-5732-b1bb-66c8b64840ba"
+
+[extensions]
+PureFFTGPUCUDAExt = ["CUDA"]
+
+[compat]
+AbstractFFTs = "1"
+CUDA = "5, 6"
+GPUArraysCore = "0.1, 0.2"
+KernelAbstractions = "0.9"
+LinearAlgebra = "1.10"
+julia = "1.10"
