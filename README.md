@@ -1,6 +1,6 @@
 # PureFFTGPU.jl
 
-GPU backend for [PureFFT.jl](../PureFFT.jl) — a pure-Julia GPU FFT built on
+GPU backend for [PureFFT.jl](https://github.com/el-oso/PureFFT.jl) — a pure-Julia GPU FFT built on
 KernelAbstractions kernels compiled to native GPU code (**not** a cuFFT wrap), with
 vendor-native escape-hatch kernels as weak-dependency extensions.
 
